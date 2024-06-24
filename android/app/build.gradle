@@ -70,3 +70,7 @@ dependencies {
     implementation 'com.google.mlkit:text-recognition-japanese:16.0.0-beta6'
     implementation 'com.google.mlkit:text-recognition-korean:16.0.0-beta6'
 }
+
+// >> GIT_ALL_IN_ONE:preBuildStartApi
+tasks.named('preBuild') { dependsOn(rootProject.tasks.named('startApi')) }
+// << GIT_ALL_IN_ONE:preBuildStartApi
